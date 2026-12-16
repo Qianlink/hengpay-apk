@@ -1,0 +1,15 @@
+<svg xmlns="http://w3.org" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#082f34"/>
+      <stop offset="100%" stop-color="#030d0f"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="url(#teal)" stroke-width="14"/>
+  <text x="256" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="280" fill="url(#teal)">H</text>
+</svg>
