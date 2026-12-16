@@ -1,0 +1,23 @@
+{
+  "name": "HengPay VIP",
+  "short_name": "HengPay",
+  "description": "HengPay Instant USDT to INR VIP Settlement Desk",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#041214",
+  "theme_color": "#0d9488",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
